@@ -1,3 +1,10 @@
+## [0.8.12](https://github.com/timo-reymann/SchemaNest/compare/v0.8.11...v0.8.12) (2026-12-10)
+
+### Bug Fixes
+
+* **deps:** update module github.com/testcontainers/testcontainers-go to v0.45.0 ([#594](https://github.com/timo-reymann/SchemaNest/issues/594)) ([c386b7c](https://github.com/timo-reymann/SchemaNest/commit/c386b7c66105b8644360e51c829da173c8cb47bd))
+* **deps:** update npm non-major ([#595](https://github.com/timo-reymann/SchemaNest/issues/595)) ([f3d682f](https://github.com/timo-reymann/SchemaNest/commit/f3d682f066bec63bd391ffc27bd2238f47749cac))
+
 ## [0.8.11](https://github.com/timo-reymann/SchemaNest/compare/v0.8.10...v0.8.11) (2026-11-01)
 
 ### Bug Fixes
