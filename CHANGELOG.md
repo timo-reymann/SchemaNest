@@ -1,3 +1,9 @@
+## [0.8.13](https://github.com/timo-reymann/SchemaNest/compare/v0.8.12...v0.8.13) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** update npm non-major ([#599](https://github.com/timo-reymann/SchemaNest/issues/599)) ([a3f4e41](https://github.com/timo-reymann/SchemaNest/commit/a3f4e41200c60777cbc548c44955ed82f57ddccd))
+
 ## [0.8.12](https://github.com/timo-reymann/SchemaNest/compare/v0.8.11...v0.8.12) (2026-12-10)
 
 ### Bug Fixes
