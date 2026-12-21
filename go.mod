@@ -14,7 +14,7 @@ require (
 	github.com/mattn/go-sqlite3 v1.14.49
 	github.com/oapi-codegen/runtime v1.5.0
 	github.com/testcontainers/testcontainers-go v0.45.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 )
 
 require (
