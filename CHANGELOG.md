@@ -1,3 +1,9 @@
+## [0.8.16](https://github.com/timo-reymann/SchemaNest/compare/v0.8.15...v0.8.16) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update npm non-major to v16.5.3 ([#606](https://github.com/timo-reymann/SchemaNest/issues/606)) ([3224519](https://github.com/timo-reymann/SchemaNest/commit/3224519580603d85d99eeddb3631403917a5e03e))
+
 ## [0.8.15](https://github.com/timo-reymann/SchemaNest/compare/v0.8.14...v0.8.15) (2026-12-23)
 
 ### Bug Fixes
