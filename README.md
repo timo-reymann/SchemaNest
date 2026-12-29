@@ -1,5 +1,10 @@
 SchemaNest
 ===
+
+<p align="center">
+	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/SchemaNest/main/.github/images/NestHub.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/SchemaNest?label=version)](https://github.com/timo-reymann/SchemaNest/releases)
 [![Docker Pulls](https://img.shields.io/docker/pulls/timoreymann/schemanest-cli?style=flat&label=CLI%20docker%20pulls)](https://hub.docker.com/r/timoreymann/schemanest-cli)
@@ -15,11 +20,8 @@ SchemaNest
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_SchemaNest&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_SchemaNest)
 
 <p align="center">
-	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/SchemaNest/main/.github/images/NestHub.png">
-    <br />
     Where schemas grow, thrive, and scale with your team.
 </p>
-
 
 ## Background
 
