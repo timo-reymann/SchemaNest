@@ -1,5 +1,11 @@
 SchemaNest
 ===
+
+<p align="center">
+	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/SchemaNest/main/.github/images/NestHub.png">
+</p>
+
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/SchemaNest?label=version)](https://github.com/timo-reymann/SchemaNest/releases)
 [![Docker Pulls](https://img.shields.io/docker/pulls/timoreymann/schemanest-cli?style=flat&label=CLI%20docker%20pulls)](https://hub.docker.com/r/timoreymann/schemanest-cli)
 [![Docker Pulls](https://img.shields.io/docker/pulls/timoreymann/schemanest-registry?style=flat&label=Registry%20docker%20pulls)](https://hub.docker.com/r/timoreymann/schemanest-registry)
@@ -13,24 +19,23 @@ SchemaNest
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_SchemaNest&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_SchemaNest)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_SchemaNest&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_SchemaNest)
 
-<p align="center">
-	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/SchemaNest/main/.github/images/NestHub.png">
-    <br />
-    Where schemas grow, thrive, and scale with your team.
-</p>
+Where schemas grow, thrive, and scale with your team.
 
-## Features
+## Background
 
-- Supports uploading and versioning JSON schemas to a central repository.
-- Provides a web interface for browsing and searching schemas.
-- CLI tool for uploading schemas from the command line.
-- Accessible by default for screen-readers and visually impaired people.
+Managing JSON Schemas is not rocket science. But every company I worked on had its own way of doing it. Some used a
+simple file share, others had a complex setup with multiple repositories and CI/CD pipelines. I wanted to create a
+solution that is straightforward to use, flexible, and can be adapted to any workflow.
 
-## Requirements
+There are already a few tools out there that do a great job at managing JSON schemas. But they are either too complex or
+too resource-intensive for my needs. I wanted to create a tool that is easy to use, lightweight, and can be run on any
+machine.
+
+## Install
+
+### Requirements
 
 - Postgres for production usage (SQLite is only recommended for evaluation and smaller instances)
-
-## Installation
 
 ### CLI
 
@@ -126,15 +131,12 @@ schema-nest-cli --help
 schema-nest-registry serve-http --port "8080"
 ```
 
-## Motivation
+## Features
 
-Managing JSON Schemas is not rocket science. But every company I worked on had its own way of doing it. Some used a
-simple file share, others had a complex setup with multiple repositories and CI/CD pipelines. I wanted to create a
-solution that is straightforward to use, flexible, and can be adapted to any workflow.
-
-There are already a few tools out there that do a great job at managing JSON schemas. But they are either too complex or
-too resource-intensive for my needs. I wanted to create a tool that is easy to use, lightweight, and can be run on any
-machine.
+- Supports uploading and versioning JSON schemas to a central repository.
+- Provides a web interface for browsing and searching schemas.
+- CLI tool for uploading schemas from the command line.
+- Accessible by default for screen-readers and visually impaired people.
 
 ## Documentation
 
@@ -147,18 +149,6 @@ is always the latest development version.
 
 Changes to the API are done when ever possible in a backward-compatible manner. So make sure your consuming code can
 handle extra fields.
-
-## Contributing
-
-I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
-
-- Reporting a bug
-- Discussing the current state of the configuration
-- Submitting a fix
-- Proposing new features
-- Becoming a maintainer
-
-To get started, please read the [Contribution Guidelines](./CONTRIBUTING.md).
 
 ## Development
 
@@ -192,3 +182,19 @@ make build
 - [Confluence Schema Registry (for Kafka)](https://github.com/confluentinc/schema-registry)
     - Confluent Schema Registry provides a serving layer for your metadata. It provides a RESTful interface for storing
       and retrieving your Avro®, JSON Schema, and Protobuf schemas. [...]
+
+## Contributing
+
+I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
+
+- Reporting a bug
+- Discussing the current state of the configuration
+- Submitting a fix
+- Proposing new features
+- Becoming a maintainer
+
+To get started, please read the [Contribution Guidelines](./CONTRIBUTING.md).
+
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
