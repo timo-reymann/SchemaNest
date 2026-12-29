@@ -9428,7 +9428,7 @@ The following copyright holder information relates to the license(s) above:
 Copyright 2018-2022, 2024 Tobias Klauser
 ----
 
-Package: github.com/urfave/cli/v3:3.14.0
+Package: github.com/urfave/cli/v3:3.16.1
 
 This package contains the file LICENSE with the following contents:
 
