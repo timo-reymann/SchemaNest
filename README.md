@@ -19,9 +19,7 @@ SchemaNest
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_SchemaNest&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_SchemaNest)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_SchemaNest&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_SchemaNest)
 
-<p align="center">
-    Where schemas grow, thrive, and scale with your team.
-</p>
+Where schemas grow, thrive, and scale with your team.
 
 ## Background
 
