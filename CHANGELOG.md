@@ -1,3 +1,9 @@
+## [0.8.18](https://github.com/timo-reymann/SchemaNest/compare/v0.8.17...v0.8.18) (2026-12-30)
+
+### Bug Fixes
+
+* **deps:** update module github.com/urfave/cli/v3 to v3.16.2 ([#610](https://github.com/timo-reymann/SchemaNest/issues/610)) ([5b64f17](https://github.com/timo-reymann/SchemaNest/commit/5b64f17c065849f9962c81a4de3558fa48e7d17f))
+
 ## [0.8.17](https://github.com/timo-reymann/SchemaNest/compare/v0.8.16...v0.8.17) (2026-12-29)
 
 ### Bug Fixes
